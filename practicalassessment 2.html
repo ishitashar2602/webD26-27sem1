@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Grid Layout</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: white;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 20px auto;
+            border: 3px solid black;
+            padding: 10px;
+        }
+
+        section {
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+            border: 2px solid gray;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            gap: 16px;
+        }
+
+        .box {
+            background: #1d5fd1;
+            color: white;
+            padding: 40px 5px;
+            text-align: center;
+            font-weight: bold;
+            border: 2px solid black;
+        }
+
+       
+        .page1 {
+            grid-template-columns: 1fr;
+        }
+
+       
+        .page2 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        
+        .page3 {
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .page3 .box {
+            padding: 70px 5px;
+        }
+
+        
+        @media screen and (max-width: 480px) {
+            .container {
+                width: 90%;
+            }
+
+            .page1 {
+                grid-template-columns: 1fr;
+            }
+
+            .page2, .page3 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        
+        @media screen and (min-width: 481px) and (max-width: 768px) {
+            .page1 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .page2, .page3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+       
+        @media screen and (min-width: 769px) {
+            .page1 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .page2, .page3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <section>
+        <h1>Mobile Grid First View</h1>
+
+        <div class="grid page1">
+            <div class="box">Case 1</div>
+            <div class="box">Case 2</div>
+            <div class="box">Case 3</div>
+            <div class="box">Case 4</div>
+            <div class="box">Case 5</div>
+            <div class="box">Case 6</div>
+        </div>
+    </section>
+
+    <section>
+        <h1>Mobile Grid First View</h1>
+
+        <div class="grid page2">
+            <div class="box">Case 1</div>
+            <div class="box">Case 2</div>
+            <div class="box">Case 3</div>
+            <div class="box">Case 4</div>
+            <div class="box">Case 5</div>
+            <div class="box">Case 6</div>
+        </div>
+    </section>
+
+    <section>
+        <h1>Mobile Grid First View</h1>
+
+        <div class="grid page3">
+            <div class="box">Case 1</div>
+            <div class="box">Case 2</div>
+            <div class="box">Case 3</div>
+            <div class="box">Case 4</div>
+            <div class="box">Case 5</div>
+            <div class="box">Case 6</div>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
