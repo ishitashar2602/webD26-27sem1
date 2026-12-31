@@ -1,0 +1,1188 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>NOVARYN | Explore Beyond</title>
+
+<style>
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: #F5F5F5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.small-heading {
+    text-align: center;
+    color: #C5A7FF;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #101010;
+    border-bottom: 1px solid #292929;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 23px;
+}
+
+nav a {
+    font-size: 12px;
+    color: #BDBDBD;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #C5A7FF;
+}
+
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background:
+    linear-gradient(90deg, #101010 35%, rgba(16,16,16,0.5)),
+    url("https://images.unsplash.com/photo-1518770660439-4636190af475?w=1600");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-label {
+    color: #C5A7FF;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    max-width: 650px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #C5A7FF;
+}
+
+.hero p {
+    color: #BDBDBD;
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #C5A7FF;
+    color: #101010;
+    padding: 14px 27px;
+    font-weight: bold;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+
+.curiosity {
+    background: #151515;
+}
+
+.curiosity-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.curiosity-card {
+    background: #1B1B1B;
+    border: 1px solid #333333;
+    padding: 35px 20px;
+    transition: 0.3s;
+}
+
+.curiosity-card:hover {
+    border-color: #C5A7FF;
+    transform: translateY(-5px);
+}
+
+.curiosity-card h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.curiosity-card p {
+    color: #AAAAAA;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+.discovery {
+    background: #101010;
+}
+
+.discovery-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    background: #1B1B1B;
+    padding: 25px;
+    border: 1px solid #333333;
+}
+
+.discovery-box img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.discovery-content h3 {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+.discovery-content p {
+    color: #AAAAAA;
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.discovery-content h4 {
+    color: #C5A7FF;
+    margin-bottom: 12px;
+}
+
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.product-card {
+    background: #1B1B1B;
+    border: 1px solid #303030;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: #C5A7FF;
+}
+
+.product-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 18px;
+}
+
+.category-tag {
+    color: #C5A7FF;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.product-info h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.product-info p {
+    color: #AAAAAA;
+    font-size: 13px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.price {
+    color: #C5A7FF;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.product-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.product-buttons a {
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    border: 1px solid #C5A7FF;
+    transition: 0.3s;
+}
+
+.view-btn {
+    color: #C5A7FF;
+}
+
+.cart-btn {
+    background: #C5A7FF;
+    color: #101010;
+}
+
+.product-buttons a:hover {
+    background: white;
+    color: #101010;
+}
+
+
+.details {
+    background: #151515;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.detail-card {
+    padding: 28px;
+    background: #1B1B1B;
+    border: 1px solid #333333;
+    border-left: 3px solid #C5A7FF;
+    scroll-margin-top: 100px;
+}
+
+.detail-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.detail-price {
+    color: #C5A7FF !important;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.detail-card p {
+    color: #AAAAAA;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.detail-card h4 {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    color: #C5A7FF;
+}
+
+.detail-card ul {
+    padding-left: 20px;
+    color: #BBBBBB;
+    font-size: 13px;
+    line-height: 2;
+}
+
+.detail-card .ideal {
+    margin-top: 18px;
+    border-top: 1px solid #333333;
+    padding-top: 15px;
+    color: #F5F5F5;
+}
+
+
+.comparison {
+    background: #151515;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1B1B1B;
+    min-width: 550px;
+}
+
+th, td {
+    border: 1px solid #383838;
+    padding: 18px;
+    text-align: left;
+    font-size: 13px;
+}
+
+th {
+    color: #C5A7FF;
+    background: #222222;
+}
+
+td {
+    color: #BBBBBB;
+}
+
+
+.reviews {
+    background: #101010;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.review-card {
+    padding: 28px;
+    background: #1B1B1B;
+    border: 1px solid #333333;
+}
+
+.stars {
+    color: #C5A7FF;
+    margin-bottom: 15px;
+}
+
+.review-card p {
+    color: #BBBBBB;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.review-card h4 {
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+
+.cart {
+    text-align: center;
+    background: #151515;
+}
+
+.cart-box {
+    max-width: 600px;
+    margin: auto;
+    background: #1B1B1B;
+    padding: 40px 25px;
+    border: 1px solid #333333;
+}
+
+.cart-box h3 {
+    margin-bottom: 15px;
+}
+
+.cart-box p {
+    color: #AAAAAA;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+.story {
+    background: #171717;
+}
+
+.story-label {
+    color: #C5A7FF;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 30px;
+}
+
+.story h2 {
+    font-size: 45px;
+    line-height: 1.3;
+    max-width: 750px;
+    margin-bottom: 30px;
+}
+
+.story h2 span {
+    color: #C5A7FF;
+}
+
+.story-text {
+    color: #B5B5B5;
+    line-height: 2;
+    max-width: 650px;
+    font-size: 15px;
+}
+
+.story-ending {
+    margin-top: 30px;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+
+.faq {
+    background: #101010;
+}
+
+.faq-box {
+    max-width: 800px;
+    margin: auto;
+}
+
+details {
+    background: #1B1B1B;
+    border: 1px solid #333333;
+    margin-bottom: 12px;
+    padding: 20px;
+}
+
+summary {
+    cursor: pointer;
+    color: #F5F5F5;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+details p {
+    color: #AAAAAA;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 15px;
+}
+
+
+.newsletter {
+    background: #171717;
+    text-align: center;
+}
+
+.newsletter p {
+    color: #AAAAAA;
+    margin: 15px 0 25px;
+    line-height: 1.7;
+}
+
+.newsletter input {
+    padding: 14px;
+    width: 260px;
+    max-width: 100%;
+    background: #101010;
+    border: 1px solid #555555;
+    color: white;
+    margin-right: 8px;
+}
+
+.newsletter button {
+    padding: 14px 20px;
+    border: none;
+    background: #C5A7FF;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.closing-line {
+    padding: 75px 20px;
+    text-align: center;
+    background: #101010;
+}
+
+.closing-line h2 {
+    font-size: 25px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.closing-line p {
+    color: #AAAAAA;
+}
+
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #171717;
+    border-top: 1px solid #303030;
+}
+
+footer p {
+    color: #888888;
+    font-size: 12px;
+    line-height: 2;
+}
+
+
+@media (max-width: 900px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .curiosity-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .review-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .products-grid,
+    .curiosity-grid,
+    .detail-grid,
+    .review-grid,
+    .discovery-box {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .story h2 {
+        font-size: 32px;
+    }
+
+    .discovery-box img {
+        height: 230px;
+    }
+
+    .newsletter input {
+        margin: 0 0 10px;
+        width: 100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+
+<nav>
+    <div class="logo">NOVARYN.</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#curiosity">Discover</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#cart">Cart</a></li>
+        <li><a href="#story">Our Story</a></li>
+    </ul>
+</nav>
+
+
+<section class="hero" id="home">
+
+    <p class="hero-label">A NEW WAY TO EXPLORE TECHNOLOGY</p>
+
+    <h1>
+        TOMORROW IS
+        <span>CLOSER</span>
+        THAN YOU THINK.
+    </h1>
+
+    <p>
+        Discover innovative gadgets, unexpected technology
+        and ideas that make everyday life extraordinary.
+    </p>
+
+    <a href="#products" class="main-btn">EXPLORE DISCOVERIES</a>
+
+</section>
+
+
+<section class="curiosity" id="curiosity">
+
+    <p class="small-heading">FIND YOUR NEXT DISCOVERY</p>
+
+    <h2 class="section-title">WHAT ARE YOU CURIOUS ABOUT?</h2>
+
+    <div class="curiosity-grid">
+
+        <div class="curiosity-card">
+            <h3>SMART LIVING</h3>
+            <p>Make everyday life more interesting.</p>
+        </div>
+
+        <div class="curiosity-card">
+            <h3>PERSONAL TECH</h3>
+            <p>Discover technology that moves with you.</p>
+        </div>
+
+        <div class="curiosity-card">
+            <h3>CREATIVE TOOLS</h3>
+            <p>Turn ideas into something extraordinary.</p>
+        </div>
+
+        <div class="curiosity-card">
+            <h3>UNEXPECTED FINDS</h3>
+            <p>For things you never knew existed.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="discovery">
+
+    <p class="small-heading">TODAY'S SPECIAL DISCOVERY</p>
+
+    <h2 class="section-title">DISCOVERY OF THE DAY</h2>
+
+    <div class="discovery-box">
+
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900"
+        alt="Modern headphones">
+
+        <div class="discovery-content">
+
+            <p class="category-tag">PERSONAL TECHNOLOGY</p>
+
+            <h3>SoundSphere Headphones</h3>
+
+            <p>
+                What if your everyday listening experience
+                could become something more immersive?
+                SoundSphere represents the idea of combining
+                modern design with everyday entertainment.
+            </p>
+
+            <h4>WHY IT'S INTERESTING</h4>
+
+            <p>
+                It brings together technology, creativity
+                and personal style in one everyday accessory.
+            </p>
+
+            <a href="#headphones" class="main-btn">DISCOVER MORE</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section id="products">
+
+    <p class="small-heading">HANDPICKED FOR THE CURIOUS</p>
+
+    <h2 class="section-title">FEATURED DISCOVERIES</h2>
+
+    <div class="products-grid">
+
+        <div class="product-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRoEVU4NpF7kpuiC6DLhi6_KdFQtrBo_5lsTt0_r1diA&s=10" alt="Wireless charger">
+            <div class="product-info">
+                <p class="category-tag">SMART LIVING</p>
+                <h3>Orbit Wireless Charger</h3>
+                <p>A modern charging experience for everyday devices.</p>
+                <div class="price">₹2,499</div>
+                <div class="product-buttons">
+                    <a href="#orbit" class="view-btn">View Product</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=600" alt="Smart ring">
+            <div class="product-info">
+                <p class="category-tag">PERSONAL TECH</p>
+                <h3>NexGen Smart Ring</h3>
+                <p>Compact wearable technology with a futuristic design.</p>
+                <div class="price">₹3,999</div>
+                <div class="product-buttons">
+                    <a href="#nexgen" class="view-btn">View Product</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?w=600" alt="Projector">
+            <div class="product-info">
+                <p class="category-tag">ENTERTAINMENT</p>
+                <h3>Pocket Projector</h3>
+                <p>Bring a bigger viewing experience into smaller spaces.</p>
+                <div class="price">₹5,499</div>
+                <div class="product-buttons">
+                    <a href="#projector" class="view-btn">View Product</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1595225476474-87563907a212?w=600" alt="Mechanical keyboard">
+            <div class="product-info">
+                <p class="category-tag">CREATIVE TOOLS</p>
+                <h3>Mecha Keyboard</h3>
+                <p>A creative workspace essential with a distinctive feel.</p>
+                <div class="price">₹4,299</div>
+                <div class="product-buttons">
+                    <a href="#keyboard" class="view-btn">View Product</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600" alt="Ambient light">
+            <div class="product-info">
+                <p class="category-tag">SMART LIVING</p>
+                <h3>Ambient Glow Light</h3>
+                <p>Give your personal space a new atmosphere.</p>
+                <div class="price">₹1,899</div>
+                <div class="product-buttons">
+                    <a href="#lamp" class="view-btn">View Product</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600" alt="Headphones">
+            <div class="product-info">
+                <p class="category-tag">PERSONAL TECH</p>
+                <h3>SoundSphere Headphones</h3>
+                <p>Explore an immersive everyday listening experience.</p>
+                <div class="price">₹2,999</div>
+                <div class="product-buttons">
+                    <a href="#headphones" class="view-btn">View Product</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600" alt="Camera">
+            <div class="product-info">
+                <p class="category-tag">CREATIVE TOOLS</p>
+                <h3>Instant Snap Camera</h3>
+                <p>Capture moments with a creative twist.</p>
+                <div class="price">₹6,499</div>
+                <div class="product-buttons">
+                    <a href="#camera" class="view-btn">View Product</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600" alt="Workspace">
+            <div class="product-info">
+                <p class="category-tag">CREATIVE TOOLS</p>
+                <h3>Future Desk Station</h3>
+                <p>A smarter-looking setup for ideas and productivity.</p>
+                <div class="price">₹3,499</div>
+                <div class="product-buttons">
+                    <a href="#desk" class="view-btn">View Product</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="details" id="product-details">
+
+    <p class="small-heading">EXPLORE EVERY DETAIL</p>
+    <h2 class="section-title">GET TO KNOW YOUR DISCOVERY</h2>
+
+    <div class="detail-grid">
+
+        <div class="detail-card" id="orbit">
+            <h3>Orbit Wireless Charger</h3>
+            <p class="detail-price">₹2,499</p>
+            <p>A modern wireless charging concept designed to keep everyday devices powered without messy cables. Its minimal design makes it a stylish addition to any workspace.</p>
+            <h4>KEY FEATURES</h4>
+            <ul>
+                <li>Minimal and compact design</li>
+                <li>Wireless charging concept</li>
+                <li>Suitable for modern workspaces</li>
+            </ul>
+            <p class="ideal">IDEAL FOR: People who love clean and organised spaces.</p>
+        </div>
+
+        <div class="detail-card" id="nexgen">
+            <h3>NexGen Smart Ring</h3>
+            <p class="detail-price">₹3,999</p>
+            <p>A futuristic wearable accessory that brings smart technology into a compact ring design. Created for people who prefer technology that blends naturally into everyday life.</p>
+            <h4>KEY FEATURES</h4>
+            <ul>
+                <li>Compact wearable design</li>
+                <li>Modern and minimal appearance</li>
+                <li>Technology-inspired accessory</li>
+            </ul>
+            <p class="ideal">IDEAL FOR: Curious minds and wearable-tech enthusiasts.</p>
+        </div>
+
+        <div class="detail-card" id="projector">
+            <h3>Pocket Projector</h3>
+            <p class="detail-price">₹5,499</p>
+            <p>A portable projector concept that turns ordinary spaces into personal viewing areas. Enjoy the idea of a bigger screen experience without needing a permanent setup.</p>
+            <h4>KEY FEATURES</h4>
+            <ul>
+                <li>Portable design concept</li>
+                <li>Flexible viewing experience</li>
+                <li>Suitable for entertainment spaces</li>
+            </ul>
+            <p class="ideal">IDEAL FOR: Movie lovers and entertainment enthusiasts.</p>
+        </div>
+
+        <div class="detail-card" id="keyboard">
+            <h3>Mecha Keyboard</h3>
+            <p class="detail-price">₹4,299</p>
+            <p>A mechanical keyboard concept designed to bring personality and character to your desk. A great addition for people who enjoy creative and personalised workspaces.</p>
+            <h4>KEY FEATURES</h4>
+            <ul>
+                <li>Mechanical keyboard design</li>
+                <li>Distinctive desktop accessory</li>
+                <li>Designed for everyday typing</li>
+            </ul>
+            <p class="ideal">IDEAL FOR: Students, creators and tech enthusiasts.</p>
+        </div>
+
+        <div class="detail-card" id="lamp">
+            <h3>Ambient Glow Light</h3>
+            <p class="detail-price">₹1,899</p>
+            <p>A contemporary lighting concept that adds a different atmosphere to your personal space. Its modern appearance makes it both a lighting accessory and a decorative element.</p>
+            <h4>KEY FEATURES</h4>
+            <ul>
+                <li>Contemporary design</li>
+                <li>Ambient lighting concept</li>
+                <li>Suitable for bedrooms and desks</li>
+            </ul>
+            <p class="ideal">IDEAL FOR: People who enjoy creative room setups.</p>
+        </div>
+
+        <div class="detail-card" id="headphones">
+            <h3>SoundSphere Headphones</h3>
+            <p class="detail-price">₹2,999</p>
+            <p>A modern headphone concept created around immersive listening and everyday convenience. Its stylish design makes it a useful companion for music and entertainment.</p>
+            <h4>KEY FEATURES</h4>
+            <ul>
+                <li>Over-ear headphone design</li>
+                <li>Designed for everyday listening</li>
+                <li>Modern appearance</li>
+            </ul>
+            <p class="ideal">IDEAL FOR: Music lovers and entertainment fans.</p>
+        </div>
+
+        <div class="detail-card" id="camera">
+            <h3>Instant Snap Camera</h3>
+            <p class="detail-price">₹6,499</p>
+            <p>A creative camera concept inspired by instant photography. Designed for people who enjoy capturing moments and giving memories a more personal touch.</p>
+            <h4>KEY FEATURES</h4>
+            <ul>
+                <li>Instant photography-inspired design</li>
+                <li>Creative camera concept</li>
+                <li>Designed for capturing memories</li>
+            </ul>
+            <p class="ideal">IDEAL FOR: Photography enthusiasts and travellers.</p>
+        </div>
+
+        <div class="detail-card" id="desk">
+            <h3>Future Desk Station</h3>
+            <p class="detail-price">₹3,499</p>
+            <p>A futuristic workspace concept that brings together organisation and modern technology. Designed to make your desk look more organised and inspiring.</p>
+            <h4>KEY FEATURES</h4>
+            <ul>
+                <li>Modern workspace concept</li>
+                <li>Minimal design approach</li>
+                <li>Suitable for study and work setups</li>
+            </ul>
+            <p class="ideal">IDEAL FOR: Students, professionals and creators.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="comparison">
+
+    <p class="small-heading">MAKE A SMARTER DISCOVERY</p>
+    <h2 class="section-title">PRODUCT COMPARISON</h2>
+
+    <div class="table-container">
+
+        <table>
+
+            <tr>
+                <th>PRODUCT</th>
+                <th>MAIN PURPOSE</th>
+                <th>DESIGN</th>
+                <th>PRICE</th>
+            </tr>
+
+            <tr>
+                <td>Orbit Charger</td>
+                <td>Charging</td>
+                <td>Compact</td>
+                <td>₹2,499</td>
+            </tr>
+
+            <tr>
+                <td>NexGen Ring</td>
+                <td>Wearable tech</td>
+                <td>Minimal</td>
+                <td>₹3,999</td>
+            </tr>
+
+            <tr>
+                <td>Pocket Projector</td>
+                <td>Entertainment</td>
+                <td>Portable</td>
+                <td>₹5,499</td>
+            </tr>
+
+            <tr>
+                <td>Mecha Keyboard</td>
+                <td>Typing</td>
+                <td>Mechanical</td>
+                <td>₹4,299</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+<section class="reviews">
+
+    <p class="small-heading">WHAT PEOPLE MIGHT SAY</p>
+    <h2 class="section-title">THE EXPERIENCE</h2>
+
+    <div class="review-grid">
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"The product collection feels different from ordinary gadget stores. I love the modern presentation."</p>
+            <h4>— Demo Customer 01</h4>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"The product descriptions make exploring the collection interesting and easy."</p>
+            <h4>— Demo Customer 02</h4>
+        </div>
+
+        <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"A clean and futuristic shopping experience with a unique visual identity."</p>
+            <h4>— Demo Customer 03</h4>
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="cart" id="cart">
+
+    <p class="small-heading">YOUR DISCOVERIES</p>
+    <h2 class="section-title">SHOPPING CART</h2>
+
+    <div class="cart-box">
+
+        <h3>YOUR NEXT DISCOVERY STARTS HERE.</h3>
+
+        <p>
+            Explore our featured collection and choose
+            something that inspires your curiosity.
+        </p>
+
+        <br>
+
+        <a href="#products" class="main-btn">CONTINUE EXPLORING</a>
+
+    </div>
+
+</section>
+
+
+<section class="story" id="story">
+
+    <p class="story-label">THE IDEA BEHIND NOVARYN</p>
+
+    <h2>
+        WE BELIEVE THERE IS
+        <span>MORE TO DISCOVER.</span>
+    </h2>
+
+    <p class="story-text">
+        NOVARYN was created from a simple curiosity:
+        what if everyday technology could be more
+        interesting, more creative and more inspiring?
+
+        We believe innovation is not just about
+        what's next. It's about discovering things
+        that make us look at the world differently.
+
+        From clever everyday gadgets to extraordinary
+        technological ideas, NOVARYN brings discoveries
+        together for people who love exploring beyond
+        the ordinary.
+    </p>
+
+    <p class="story-ending">Stay curious. Explore beyond.</p>
+
+</section>
+
+
+<section class="faq">
+
+    <p class="small-heading">GOOD TO KNOW</p>
+    <h2 class="section-title">FREQUENTLY ASKED QUESTIONS</h2>
+
+    <div class="faq-box">
+
+        <details>
+            <summary>What is NOVARYN?</summary>
+            <p>NOVARYN is a futuristic technology and gadget discovery store concept featuring innovative products and modern ideas.</p>
+        </details>
+
+        <details>
+            <summary>What kind of products are available?</summary>
+            <p>Our concept collection includes smart accessories, creative tools, personal technology and entertainment gadgets.</p>
+        </details>
+
+        <details>
+            <summary>How can I explore a product?</summary>
+            <p>Click on the View Product option to explore its description, key features and intended use.</p>
+        </details>
+
+        <details>
+            <summary>Can I place an order on NOVARYN?</summary>
+            <p>This is an academic website demonstration. Real ordering and payment services are not currently connected.</p>
+        </details>
+
+        <details>
+            <summary>Why is NOVARYN different?</summary>
+            <p>NOVARYN focuses on curiosity, discovery and a minimal futuristic approach to presenting technology.</p>
+        </details>
+
+    </div>
+
+</section>
+
+
+<section class="newsletter">
+
+    <p class="small-heading">STAY UPDATED</p>
+
+    <h2 class="section-title">STAY CURIOUS.</h2>
+
+    <p>
+        Discover new ideas, interesting technology
+        and the future of everyday gadgets.
+    </p>
+
+    <form action="#">
+        <input type="email" placeholder="Enter your email address" aria-label="Email address">
+        <button type="submit">SUBSCRIBE</button>
+    </form>
+
+</section>
+
+
+<section class="closing-line">
+
+    <h2>THE FUTURE IS FULL OF POSSIBILITIES.</h2>
+
+    <p>Keep looking. Keep questioning. Keep discovering.</p>
+
+</section>
+
+
+<footer>
+
+    <p>© 2026 NOVARYN. All Rights Reserved.</p>
+    <p>Tomorrow is closer than you think.</p>
+
+</footer>
+
+</body>
+</html>
